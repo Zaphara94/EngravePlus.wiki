@@ -1,9 +1,9 @@
 ### Commands
 **/engrave** - Displays the in-game command reference.
 
-**/engrave name <new item name>** - Engraves the currently held item stack with the desired name. This can include spaces, color codes and formatting codes.
+**/engrave <new item name>** - Engraves the currently held item stack with the desired name. This can include spaces, color codes and formatting codes.
 
-**/engrave name** - Removes the name from the currently held item stack, returning it to the default name.
+**/engrave null** - Removes the name from the currently held item stack, returning it to the default name.
 
 **/engrave lore** - Adds a blank line of lore to the currently held item stack, below the previous line.
 
