@@ -1,3 +1,7 @@
 Welcome to the EngravePlus wiki!
 
-This is the wiki where all information about this plugin is kept.
+Do you miss the old Engrave plugin, that allowed you to name items effortlessly, or add lore to items, all without an anvil? I know I did, as it was one of the best donation perks given on an old server I used to play on. I originally replaced the plugin with a script using Skript, however that method lacked coloring and formatting, due to some limitations with the newest versions of Skript. Then I tried to use the original plugin. The classic plugin still works, except for any new items added to the game- so I decided to crack my knuckles and re-code the "perfect" Engrave plugin, this time adding a few extra protections and features that I felt the original lacked.
+
+The original plugin had all rights reserved, and no source code anywhere to be found, so none of the original code was used in creating this masterpiece of a plugin, and I really hope you guys enjoy the plugin as much as I know I do.
+
+The plugin is compiled against the 1.14 Spigot API, however I tested the plugin on 1.8.3, 1.9.4, 1.10.0, 1.11, 1.12.2, and 1.13.2 and the plugin works just as well on all of those versions. Theoretically it should also work on 1.7.10 and below, however I have not tested this!
