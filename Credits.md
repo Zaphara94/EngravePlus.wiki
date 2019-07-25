@@ -1,0 +1,1 @@
+Original plugin, which provided the inspiration for this one: Engrave by Dragonphase, All Rights Reserved: https://dev.bukkit.org/projects/engrave
